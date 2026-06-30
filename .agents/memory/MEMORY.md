@@ -1,0 +1,1 @@
+- [Supabase DB push gotcha](supabase-db-push.md) — drizzle-kit push is broken (malformed SUPABASE_DB_URL); apply DDL via raw-SQL node script run from inside lib/db, keep schema files for typing.

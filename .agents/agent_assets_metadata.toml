@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "RN6E0nKxIXUlgAEbIwhZG"
+uri = "file://artifacts/genesis-companion/public/hero.png"
+type = "image"
+title = "Bible in sunlit room"
+
+[[generated]]
+id = "21UlCWfhcaBKeAUm9sg4T"
+uri = "file://artifacts/genesis-companion/public/feature-ai.png"
+type = "image"
+title = "Glowing modern smartphone in library"
+
+[[generated]]
+id = "qdzYREPoEQEyTPxZEwPiD"
+uri = "file://artifacts/genesis-companion/public/feature-worship.png"
+type = "image"
+title = "Ethereal golden soundwaves"
+
+[[generated]]
+id = "dpULb-874qFECSg8g4znK"
+uri = "file://artifacts/genesis-companion/public/feature-church.png"
+type = "image"
+title = "Modern church lighting"
